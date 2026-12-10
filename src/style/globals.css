@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "./foundation.css";
+@import "./layout.css";
+@import "./marketing.css";
+@import "./forms.css";
+@import "./editorial.css";
+
+@theme inline {
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+}

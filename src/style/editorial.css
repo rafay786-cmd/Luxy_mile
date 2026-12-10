@@ -1,0 +1,137 @@
+.editorial-artwork {
+  display: block;
+  height: auto;
+  pointer-events: none;
+}
+
+.home-hero-intro,
+.interior-intro {
+  position: relative;
+  isolation: isolate;
+}
+
+.home-hero-intro {
+  display: flex;
+  align-items: center;
+}
+
+.home-hero-drawing,
+.interior-watermark {
+  position: absolute;
+  z-index: -1;
+}
+
+.home-hero-drawing {
+  right: 0;
+  bottom: -1.75rem;
+  width: min(74%, 27rem);
+  opacity: .25;
+}
+
+.interior-hero { overflow: clip; }
+
+.interior-watermark {
+  right: -1.2rem;
+  bottom: -3.2rem;
+  width: min(68%, 20rem);
+  opacity: .25;
+}
+
+.interior-text-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .55fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.interior-drawing {
+  width: min(100%, 23rem);
+  max-height: 15rem;
+  justify-self: end;
+  object-fit: contain;
+  object-position: right center;
+}
+
+.process-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .45fr);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3rem);
+  margin-bottom: 1.5rem;
+}
+
+.process-intro .section-heading { margin-bottom: 0; }
+
+.process-drawing {
+  width: min(100%, 16rem);
+  justify-self: end;
+}
+
+.growth-preview-action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .8rem 1.15rem;
+}
+
+.growth-drawing {
+  width: clamp(5rem, 23%, 8.5rem);
+  margin-inline-start: auto;
+}
+
+.contact-drawing {
+  width: min(86%, 21rem);
+  margin-top: 2rem;
+}
+
+.cta-panel {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+
+.cta-panel::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: min(45%, 24rem);
+  content: "";
+  pointer-events: none;
+  background: radial-gradient(circle, var(--mint-ink) 1px, transparent 1.5px) 0 0 / 12px 12px;
+  mask-image: linear-gradient(90deg, transparent, #000);
+  opacity: .2;
+}
+
+.site-footer {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+
+.site-footer::before {
+  position: absolute;
+  z-index: -1;
+  right: -2rem;
+  bottom: -5rem;
+  width: min(48vw, 38rem);
+  aspect-ratio: 1.8;
+  content: "";
+  pointer-events: none;
+  background: var(--mint);
+  mask: url("/illustrations/route-study.webp") center / contain no-repeat;
+  opacity: .17;
+}
+
+@media (max-width: 850px) {
+  .contact-drawing { width: min(48%, 13.5rem); margin: 1rem 0 0 auto; }
+}
+
+@media (max-width: 767px) {
+  .home-hero-drawing { bottom: -.75rem; width: min(61%, 17rem); }
+  .interior-watermark { right: 0; bottom: -1.6rem; width: min(56%, 14rem); }
+  .interior-text-layout { grid-template-columns: 1fr; gap: .7rem; }
+  .interior-drawing { width: min(58%, 12.5rem); }
+  .process-intro { grid-template-columns: 1fr; gap: .7rem; }
+  .process-drawing { width: min(54%, 12.5rem); }
+  .site-footer::before { width: min(74vw, 24rem); bottom: -2rem; opacity: .13; }
+}
